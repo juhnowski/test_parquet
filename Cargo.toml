@@ -1,0 +1,8 @@
+[package]
+name = "test_parquet"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+parquet = "56.1.0"
+arrow = "56.1.0"
